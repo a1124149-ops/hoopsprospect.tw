@@ -1,5 +1,4 @@
-[index.html.html](https://github.com/user-attachments/files/36747070/index.html.html)
-# hoopsprospect.tw<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
